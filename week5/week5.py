@@ -61,6 +61,6 @@ def turtle_squares2():
 #Son üç soruyu buradan istediğinizin commentini açarak başlatabilirsiniz
 #turtle_star()
 #turtle_squares1()
-turtle_squares2()
+#turtle_squares2()
 
 scr.exitonclick()
